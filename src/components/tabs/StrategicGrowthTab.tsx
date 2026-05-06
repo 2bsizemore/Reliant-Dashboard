@@ -1,0 +1,1 @@
+export { StrategicGrowthTab } from './AllTabs';
